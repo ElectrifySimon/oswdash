@@ -22,5 +22,3 @@ open GOSW_Dashboard_v6.html
 ```
 
 An experiment, not a product. No support, no roadmap.
-
-
