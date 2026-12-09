@@ -7,8 +7,8 @@
 <p align="center">A dashboard and its data for offshore wind.</p>
 
 <p align="center">
-  <a href="https://electrifysimon.github.io/oswdash/"><img alt="live" src="https://img.shields.io/badge/live-open-FFB020?style=flat-square&labelColor=0E1116"></a>
-  <img alt="licence" src="https://img.shields.io/badge/licence-MIT-9AA3AD?style=flat-square&labelColor=0E1116">
+  <a href="https://electrifysimon.github.io/oswdash/"><img alt="live" src="https://img.shields.io/badge/live-open-FFB020?style=flat-square&labelColor=3A434E"></a>
+  <img alt="licence" src="https://img.shields.io/badge/licence-MIT-2A323C?style=flat-square&labelColor=3A434E">
 </p>
 
 One page and the data behind it, put together to look at offshore wind capacity and pipeline without opening a report.
